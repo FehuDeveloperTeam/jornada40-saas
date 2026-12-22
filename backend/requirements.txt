@@ -51,7 +51,7 @@ pydyf==0.12.1
 pyHanko==0.34.0
 pyhanko-certvalidator==0.30.0
 PyJWT==2.15.0
-pypdf==6.21.4
+pypdf==7.2.0
 pyphen==0.17.2
 python-bidi==0.6.7
 python-dateutil==2.9.0.post0
